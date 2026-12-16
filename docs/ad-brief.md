@@ -20,8 +20,9 @@ Small business owners, students, and content creators who need quick,
 good-looking slides or social media posts and are not designers.
 
 ## Problem the Ad Solves
-Making slides from scratch, or waiting for AI to generate them, takes time
-and effort. A ready-made slide is a faster starting point.
+Non-designers who need good-looking slides quickly often do not know where
+to start. (This is an assumption about the audience, not a statement about
+my own experience.)
 
 ## Brand Voice
 Casual, honest, first-person. Sounds like a real person sharing a small
