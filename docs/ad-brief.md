@@ -14,7 +14,8 @@ other designs.
 - A drawback: many of the nicest ready-made slides are only available on the
   Pro (paid) plan.
 - Before this, I had AI generate my slides.
-
+- I started my carousel from a ready-made slide.
+  
 ## Audience
 Small business owners, students, and content creators who need quick,
 good-looking slides or social media posts and are not designers.
