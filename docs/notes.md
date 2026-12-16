@@ -87,3 +87,27 @@ mention AI in only one script.
 
 **Decision:** v2 accepted as the final script prompt. The final scripts were
 corrected by hand.
+
+## Reusable Template and Brand-Type Demos (ChatGPT)
+The same template was used for a D2C product and a local business (both
+fictional). The SaaS concept ad (Canva) is the third brand type.
+
+**What worked:**
+- The tone changes by brand type: product-focused for D2C, neighborly for the local business
+- The structure stays the same (three hooks, one script, CTA, caption)
+- Spoken lines stay within the limits; hashtags and generic visuals as requested
+
+**Issues found:**
+- The D2C script invented a personal experience ("I've been looking for a
+  reusable option") despite the placeholder rule
+- Placeholder handling was inconsistent: the D2C output added a creator note,
+  the cafe output added nothing
+- The cafe output called the venue "relaxed", which the brief did not confirm
+- "Easy to carry" and "looked this good" go beyond the confirmed facts
+- Two D2C hooks have the same structure (both questions)
+- A clichéd hook in the cafe copy; the D2C tone is less energetic than requested
+
+**Decision:** accepted as demonstrations of the template. Fixes were made by
+hand and listed in each demo file.
+**Lesson:** the model fills in missing personal experience unless the rule
+is repeated at the point where the experience is used.
