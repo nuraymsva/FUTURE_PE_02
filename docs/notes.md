@@ -38,3 +38,30 @@ the top 3 hooks by platform.
 unconfirmed feeling forces the model to guess or write weak copy.
 **Decision:** v2 accepted as the final hook prompt. The final hook set was
 edited by hand.
+
+## Script Prompt v1 Evaluation (ChatGPT)
+**What worked:**
+- Used only confirmed facts; no invented results, numbers, or prices
+- Pro limitation stated honestly; did not claim Canva is free
+- Correct table format, captions, 3 hashtags, 2 alternative CTAs each
+- End card "Concept ad. Not affiliated with Canva." added to every script
+
+**Issues found:**
+- No real problem-solution-CTA structure (the problem line was missing)
+- The three scripts are too similar: one line repeated across scripts, near-identical CTAs
+- "Ready-made" repeated 5-6 times per script, which sounds robotic
+- Scripts assume the carousel started from a ready-made slide (not yet confirmed)
+- My prompt contradicted itself: hooks had to be used as written, but the
+  spoken-line limit was 10 words (one hook has 13)
+- The model's spoken word counts were wrong (53/58/48 reported; about
+  50/63/41 actual), so LLM word counts cannot be trusted
+- Target lengths exceeded the brief (Reels 30-35 s instead of 15-25 s)
+- Visual directions assumed interface details ("Pro labels")
+- The ad brief's "problem" line described my own assumption as the
+  creator's experience; it was rewritten to address the audience instead
+
+**Changes planned for v2:** force a different structure per script
+(problem-solution-CTA, honest review, mini-story), give a problem line
+addressed to the viewer, limit repeated words, allow hooks to exceed the
+line limit, remove model word counts, keep visual directions generic, and
+mention AI in only one script.
