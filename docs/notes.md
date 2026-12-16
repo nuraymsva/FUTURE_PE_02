@@ -65,3 +65,25 @@ edited by hand.
 addressed to the viewer, limit repeated words, allow hooks to exceed the
 line limit, remove model word counts, keep visual directions generic, and
 mention AI in only one script.
+
+## Script Prompt v2 Evaluation (ChatGPT): Final Prompt Version
+**Improvements over v1:**
+- Three different structures (Problem-Solution-CTA, Honest Review, Mini-story)
+- Script 1 addresses the viewer's problem instead of claiming it as my own
+- "Ready-made" repetition reduced; AI mentioned in only one script
+- Word limits mostly respected; end card on every script
+- Only confirmed facts used
+
+**Remaining issues:**
+- The Pro limitation was softened ("some nicer slides" instead of "many of
+  the nicest"); "my favorite options" is not a confirmed claim
+- Near-duplicate lines across scripts ("product promotion carousel in about
+  ten minutes"); Script 1 repeats "ten minutes" in the hook and a later line
+- Hook says "ten minutes" while the confirmed fact is "about ten minutes"
+- Script 3 is slightly over its word limit (about 52 vs. max 50)
+- Grammar slip in Script 2 ("What I liked most was the ready-made slides")
+- Visual directions are repetitive ("show your finished project" about ten
+  times) and one suggests a blank slide, which does not match what I did
+
+**Decision:** v2 accepted as the final script prompt. The final scripts were
+corrected by hand.
