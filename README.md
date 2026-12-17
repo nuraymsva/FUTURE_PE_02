@@ -31,6 +31,7 @@ exists, a bracketed placeholder is used instead.
 - ChatGPT (content generation and testing)
 - Claude (guidance on prompt structure and evaluation)
 - GitHub (documentation and delivery)
+- Google Flow (AI background visuals)
 
 ## Prompt Logic
 Each prompt uses the same structure:
