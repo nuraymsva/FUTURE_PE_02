@@ -17,6 +17,8 @@ Reels, Facebook, and YouTube Shorts.
 ## Final Deliverable
 `outputs/ugc-ad-content-pack.md`: 9 hooks, 3 platform-specific ad scripts,
 CTAs with A/B alternatives, captions, and hashtags.
+- Instagram post: https://www.instagram.com/p/DhC98NvByO_/
+- Video: `outputsvideocanva-concept-reel.mp4` (background visuals generated with AI; text overlays added separately)
 
 ## Honesty Rules
 UGC ads should sound like real experience, so every experience statement in
