@@ -111,3 +111,11 @@ fictional). The SaaS concept ad (Canva) is the third brand type.
 hand and listed in each demo file.
 **Lesson:** the model fills in missing personal experience unless the rule
 is repeated at the point where the experience is used.
+
+## Video
+Background visuals were generated with AI video tools using prompts that
+forbid text, logos, people, and any software interface. Text overlays and
+the end card ("Concept ad. Not affiliated with Canva.") were added after
+generation. No footage of Canva or of my own work is simulated; the
+experience statements come from my own hands-on test. AI use is disclosed in
+the video caption and in the Instagram post.
